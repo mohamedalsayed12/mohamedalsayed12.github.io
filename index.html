@@ -26,7 +26,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;700&family=Manrope:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
-<script src="script.js?v=4" defer></script>
+<script src="script.js?v=5" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -162,7 +162,7 @@
           <div class="project-tags"><span>Python</span><span>FastAPI</span><span>PostgreSQL</span><span>Redis</span></div>
           <div class="project-links">
             <a href="https://github.com/mohamedalsayed12/onboarding-playbook-tracker" target="_blank" rel="noopener noreferrer">Source ↗</a>
-            <a href="https://mohamedalsayed12.github.io/onboarding-demo/" target="_blank" rel="noopener noreferrer">Live demo ↗</a>
+            <a href="onboarding-demo/" target="_blank" rel="noopener noreferrer">Live demo ↗</a>
           </div>
         </div>
       </article>
@@ -233,29 +233,15 @@
       </article>
     </div>
 
-    <div class="section-head more-head"><h2>Also on GitHub</h2><span>SQL · PANDAS · BI</span></div>
-    <div id="more-list" class="more-list">
-      <a class="mini-card" href="https://github.com/mohamedalsayed12/neetcode-submissions" target="_blank" rel="noopener noreferrer">
-        <small>ALGORITHMS</small>
-        <strong>NeetCode Solutions</strong>
-        <span>Data structures and algorithms practice in Python, synced to GitHub.</span>
-      </a>
-      <a class="mini-card" href="https://github.com/mohamedalsayed12/python-for-data-analysis" target="_blank" rel="noopener noreferrer">
-        <small>PANDAS</small>
-        <strong>Netflix Demand Analysis</strong>
-        <span>Cleaned and merged three datasets and built scoring logic to rank TV shows.</span>
-      </a>
-      <a class="mini-card" href="https://github.com/mohamedalsayed12/sql" target="_blank" rel="noopener noreferrer">
-        <small>SQL</small>
-        <strong>SQL Reporting</strong>
-        <span>Reporting views and queries that clean, join and aggregate datasets.</span>
-      </a>
-      <a class="mini-card" href="https://github.com/mohamedalsayed12/Power-BI-project" target="_blank" rel="noopener noreferrer">
-        <small>POWER BI</small>
-        <strong>Data Jobs Dashboards</strong>
-        <span>Interactive reports on data job postings, salaries and skills.</span>
-      </a>
+    <div class="section-head more-head"><h2>Project explorer</h2><span>INSPIRED BY 2KABHISHEK/PROJECTS</span></div>
+    <p class="intro">Search my public repositories, filter by area, and open the source. The list loads live from GitHub when available.</p>
+    <div class="explorer-controls">
+      <label class="sr-only" for="project-search">Search projects</label>
+      <input id="project-search" type="search" placeholder="Search projects, technologies or topics…" autocomplete="off">
+      <div id="project-filters" class="project-filters" role="group" aria-label="Project category"><button type="button" class="active" data-filter="all" aria-pressed="true">All</button><button type="button" data-filter="business" aria-pressed="false">Business systems</button><button type="button" data-filter="fullstack" aria-pressed="false">Full stack</button><button type="button" data-filter="data" aria-pressed="false">Data</button><button type="button" data-filter="learning" aria-pressed="false">Learning</button></div>
     </div>
+    <p id="project-status" role="status" aria-live="polite">Loading public repositories…</p>
+    <div id="explorer-list" class="explorer-list"></div>
   </section>
 
   <section id="toolkit" class="section">
