@@ -68,3 +68,15 @@ a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 .mini-card:hover{border-color:var(--accent)}
 @media(max-width:820px){.more-list{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:480px){.more-list{grid-template-columns:1fr}}
+/* Restyle inspired by emmabostian/developer-portfolios (e.g. brittanychiang.com): spotlight, active nav, focused hover, pill tags */
+body{background:radial-gradient(600px at var(--x,50%) var(--y,-20%),rgba(140,156,255,.09),transparent 80%) fixed,var(--bg)}
+nav a{position:relative}nav a::after{content:"";position:absolute;left:0;bottom:0;height:1px;width:0;background:var(--accent);transition:width .2s ease}
+nav a[aria-current]{color:var(--ink)}nav a[aria-current]::after,nav a:hover::after{width:100%}
+.role{padding:26px 16px;margin:0 -16px;border-radius:12px;transition:background .2s ease,opacity .2s ease}
+.role:hover{background:var(--surface)}.role:hover h3{color:var(--accent)}
+.roles:hover .role:not(:hover),.project-list:hover .project-card:not(:hover){opacity:.55}
+.project-card{transition:opacity .2s ease,transform .2s ease,border-color .2s ease}
+.project-tags span{background:var(--accent-soft);color:var(--accent);border-color:transparent}
+.skills p{display:flex;flex-wrap:wrap;gap:6px}.skills p span{font:12px var(--mono);padding:3px 10px;border-radius:99px;background:var(--accent-soft);color:var(--accent)}
+@media(hover:none){.roles:hover .role:not(:hover),.project-list:hover .project-card:not(:hover){opacity:1}}
+@media(prefers-reduced-motion:reduce){.role,.project-card,nav a::after{transition:none}}
