@@ -103,12 +103,40 @@
     <p class="intro">The customer's problem, what I built and deployed, and the result. Test counts are the pytest cases in each repository. Every card links to its source.</p>
     <div id="project-list" class="project-list">
       <article class="project-card">
+        <div class="project-art pipeline" aria-hidden="true">
+          <ol><li>Collect</li><li>Clean &amp; check</li><li>Match</li><li>Fit report &amp; tailored CV</li><li>Fill form, never submit</li></ol>
+          <span class="art-caption">PROJECT / 01</span>
+        </div>
+        <div class="project-body">
+          <span class="project-kind">FastAPI · Worker</span>
+          <h3>Job Application Agent</h3>
+          <dl class="facts">
+            <div>
+              <dt>Problem</dt>
+              <dd>Job searches are split across LinkedIn, Indeed, Google Jobs and employers' careers pages, with the same searches repeated and no clear way to track good matches.</dd>
+            </div>
+            <div>
+              <dt>What I built</dt>
+              <dd>A FastAPI web app and background worker that collect listings through Apify and SerpAPI, clean and quality-check them, match them to each person's profile, and help with the application: AI fit reports, tailored CVs and a Chrome extension that fills forms but never submits them.</dd>
+            </div>
+            <div>
+              <dt>Result</dt>
+              <dd>An evolving MVP. Every paid call is reserved against a monthly budget first, and all outbound requests go through one locked-down fetch gateway. 645 tests in the repository.</dd>
+            </div>
+          </dl>
+          <div class="project-tags"><span>Python</span><span>FastAPI</span><span>PostgreSQL</span><span>Apify</span></div>
+          <div class="project-links">
+            <a href="https://github.com/mohamedalsayed12/job-application-agent" target="_blank" rel="noopener noreferrer">Source ↗</a>
+          </div>
+        </div>
+      </article>
+      <article class="project-card">
         <div class="project-art has-shot">
           <picture>
             <source type="image/webp" srcset="images/whitelight-leads-800.webp 800w, images/whitelight-leads.webp 1600w" sizes="(max-width: 820px) 100vw, 540px">
             <img src="images/whitelight-leads.jpg" alt="WhiteLight lead desk: a leads list with scores and the score breakdown for one lead." width="1600" height="1000" loading="lazy" decoding="async">
           </picture>
-          <span class="art-caption">PROJECT / 01</span>
+          <span class="art-caption">PROJECT / 02</span>
         </div>
         <div class="project-body">
           <span class="project-kind">FastAPI · AWS</span>
@@ -140,7 +168,7 @@
             <source type="image/webp" srcset="images/onboarding-tracker.webp 1024w" sizes="(max-width: 820px) 100vw, 540px">
             <img class="contain" src="images/onboarding-tracker.jpg" alt="Rollout dashboard: users per onboarding stage, stuck users and next playbook steps." width="1024" height="893" loading="lazy" decoding="async">
           </picture>
-          <span class="art-caption">PROJECT / 02</span>
+          <span class="art-caption">PROJECT / 03</span>
         </div>
         <div class="project-body">
           <span class="project-kind">FastAPI · Redis</span>
@@ -173,7 +201,7 @@
             <source type="image/webp" srcset="images/gym-social-media-800.webp 800w, images/gym-social-media.webp 1600w" sizes="(max-width: 820px) 100vw, 540px">
             <img class="contain" src="images/gym-social-media.jpg" alt="LiftLog screens: feed, workout logger, profile and login" width="1600" height="891" loading="lazy" decoding="async">
           </picture>
-          <span class="art-caption">PROJECT / 03</span>
+          <span class="art-caption">PROJECT / 04</span>
         </div>
         <div class="project-body">
           <span class="project-kind">FastAPI · React</span>
@@ -205,7 +233,7 @@
             <source type="image/webp" srcset="images/nutrition-tracker-800.webp 800w, images/nutrition-tracker.webp 1600w" sizes="(max-width: 820px) 100vw, 540px">
             <img src="images/nutrition-tracker.jpg" alt="Nutrition tracker Today page: calorie ring and macro targets" width="1600" height="800" loading="lazy" decoding="async">
           </picture>
-          <span class="art-caption">PROJECT / 04</span>
+          <span class="art-caption">PROJECT / 05</span>
         </div>
         <div class="project-body">
           <span class="project-kind">Flask · React</span>
