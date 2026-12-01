@@ -80,3 +80,6 @@ nav a[aria-current]{color:var(--ink)}nav a[aria-current]::after,nav a:hover::aft
 .skills p{display:flex;flex-wrap:wrap;gap:6px}.skills p span{font:12px var(--mono);padding:3px 10px;border-radius:99px;background:var(--accent-soft);color:var(--accent)}
 @media(hover:none){.roles:hover .role:not(:hover),.project-list:hover .project-card:not(:hover){opacity:1}}
 @media(prefers-reduced-motion:reduce){.role,.project-card,nav a::after{transition:none}}
+.skills{grid-template-columns:repeat(5,1fr)}
+@media(max-width:820px){.skills{grid-template-columns:repeat(2,1fr)}.skills>div:last-child:nth-child(odd){grid-column:1/-1}}
+@media(max-width:480px){.skills{grid-template-columns:1fr}}
