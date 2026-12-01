@@ -80,7 +80,7 @@ function renderExplorer(){
   const desc=el('p',null,repo.description||'Explore this repository to see the implementation and documentation.');
   const actions=el('div','explorer-actions');
   actions.append(linkTo(repo.html_url||gh+repo.name,'View repository ↗'));
-  const demos={'onboarding-playbook-tracker':'onboarding-demo/','whitelight-sales-bot':'whitelight-lead-bot-demo/','nutrition-tracker':'https://nutrition-tracker-alsayed-90b0d9adaf0f.herokuapp.com/'};
+  const demos={'onboarding-playbook-tracker':'onboarding-demo/','whitelight-sales-bot':'whitelight-lead-bot-demo/','nutrition-tracker':'https://nutrition-tracker-five-kappa.vercel.app','gym-social-media':'https://gym-social-media-delta.vercel.app'};
   if(demos[repo.name])actions.append(linkTo(demos[repo.name],'Try demo ↗'));
   card.append(top,title,desc,actions);explorer.append(card);
  }
